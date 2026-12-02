@@ -116,7 +116,7 @@
 
 \usepackage{subcaption}
 
-
+\usepackage{float}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%
 %                         %
@@ -277,6 +277,9 @@
 
 \usepackage{lastpage}
 
+% No-op placeholder for title page marker (title pages are manually laid out)
+\newcommand{\maketitlepage}{}
+
 
 %%%%%%%%%%%%%%%%
 %              %
@@ -337,12 +340,12 @@
 %%%%%%%%%%%%%%%
 \renewcommand{\listfigurename}{}
 \begin{center}
-    \section*{Paveikslų sąrašas}
+    \section*{Iliustracijų sąrašas}
 
 \end{center}
 
 \addcontentsline{toc}{section}
-{Paveikslų sąrašas}
+{Iliustracijų sąrašas}
 \listoffigures
 \newpage
 
@@ -365,4 +368,3 @@
 \include{11. Priedai}
 
 \end{document}
-
